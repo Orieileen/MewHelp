@@ -1,6 +1,5 @@
-# primer · 前置篇配套代码
-
-前置篇三篇「大模型到底是个啥，它又缺了什么」「Agent 是怎么让大模型动手干活的」「如何用 LangChain 写一个 Agent」的例子。每个文件都能单独跑。前四个只依赖 `openai`，后四个用 LangChain。
+# primer · 入门练习脚本
+大模型调用与 Agent 基础的独立练习(大模型 API、Function Calling、LangChain、手写 Agent 循环)。每个文件都能单独跑。前四个只依赖 `openai`，后四个用 LangChain。
 
 ## 装环境
 
